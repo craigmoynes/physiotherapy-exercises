@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "intro": "Groups 1 and 3 are confirmed matches. A/B options in groups 2, 4 and 5 are alternatives, not necessarily additional prescribed exercises.",
+  "exercises": [
+    {
+      "title": "1. Half-kneeling hip flexor stretch — confirmed",
+      "description": "Kneel on one knee with the opposite foot forward. Keep the trunk upright and gently shift forward until a stretch is felt at the front of the rear hip.",
+      "dosage": "3 × 30-second holds.",
+      "image": "https://images.ctfassets.net/hjcv6wdwxsdz/31LbsqGkyWwaiHGDmlnO9B/835b31673817ab0886c365f84725e453/image1.png?fm=png&h=588&q=90&w=800",
+      "source": "Hinge Health",
+      "sourceUrl": "https://www.hingehealth.com/gb/en/resources/articles/kneeling-hip-flexor-stretch/",
+      "fallback": "https://www.google.com/search?tbm=isch&q=half%20kneeling%20hip%20flexor%20stretch%20physiotherapy",
+      "rest": "Release and reset",
+      "sets": 3,
+      "reps": "30 seconds"
+    },
+    {
+      "title": "2A. Transversus abdominis activation with Kegels",
+      "description": "Lie on your back with knees bent. Gently draw in the lower abdomen and contract the pelvic floor while breathing normally. Release fully between repetitions.",
+      "dosage": "3 sets of 10 × 5-second holds.",
+      "image": "https://pbs.twimg.com/media/Ekl9_sYW0AAY0nu.jpg",
+      "source": "Dinçer Cüre, PT, DPT — illustration of abdominal drawing-in; pelvic floor contraction not visible",
+      "sourceUrl": "https://twitter.com/dincercure/status/1317722893950791680",
+      "fallback": "https://www.google.com/search?tbm=isch&q=supine%20transversus%20abdominis%20activation%20physiotherapy",
+      "rest": "As needed",
+      "sets": 3,
+      "reps": "10 × 5 seconds"
+    },
+    {
+      "title": "2B. Supine posterior pelvic tilt",
+      "description": "Lie on your back with knees bent. Gently rotate the pelvis to flatten the lower back toward the floor, then release.",
+      "dosage": "3 sets of 10 × 5-second holds.",
+      "image": "https://assets.website-files.com/63d984f782ac736a012cbe68/64466720532995545698a79c_Pelvic-tilts-1024x749.jpeg",
+      "source": "Inertia Physio",
+      "sourceUrl": "https://inertiaphysio.ca/blog/the-best-physiotherapy-exercises-for-lower-back-pain",
+      "fallback": "https://www.google.com/search?tbm=isch&q=supine%20posterior%20pelvic%20tilt%20physiotherapy",
+      "rest": "As needed",
+      "sets": 3,
+      "reps": "10 × 5 seconds"
+    },
+    {
+      "title": "3. Wall squat (wall slide) — confirmed",
+      "description": "With your back against a wall and feet forward, slide down by bending the knees within a comfortable range. Push through the feet to return upright.",
+      "dosage": "3 sets of 10.",
+      "image": "https://www.kramesondemand.com/utils/GetUcrImage.aspx?id=-205559",
+      "source": "Children’s Hospital of Philadelphia / Krames — illustration",
+      "sourceUrl": "https://chopib.staywellsolutionsonline.com/Bedside/22%2C34981",
+      "fallback": "https://www.google.com/search?tbm=isch&q=wall%20squat%20wall%20slide%20physiotherapy",
+      "rest": "60 seconds",
+      "sets": 3,
+      "reps": "10"
+    },
+    {
+      "title": "4A. Quadruped hip extension",
+      "description": "On hands and knees, extend one leg backward while keeping both hands on the floor and the trunk stable.",
+      "dosage": "3 sets of 10.",
+      "image": "https://www.medon.de/fileadmin/_processed_/a/0/csm_Krankengymnastik_bei_Hueftarthrose_UEbung_5_3b5c681d75.jpg",
+      "source": "Medon",
+      "sourceUrl": "https://www.medon.de/krankengymnastik_bei_hueftarthrose_uebung_4.html",
+      "fallback": "https://www.google.com/search?tbm=isch&q=quadruped%20straight%20leg%20hip%20extension%20physiotherapy",
+      "rest": "30–60 seconds",
+      "sets": 3,
+      "reps": "10"
+    },
+    {
+      "title": "4B. Bird dog",
+      "description": "On hands and knees, extend one leg and the opposite arm while keeping the trunk stable.",
+      "dosage": "3 sets of 10.",
+      "image": "https://ergo-physio-rostock.de/images/krankengymnastik-1.jpg",
+      "source": "Hand in Hand Physiotherapy",
+      "sourceUrl": "https://ergo-physio-rostock.de/",
+      "fallback": "https://www.google.com/search?tbm=isch&q=bird%20dog%20exercise%20physiotherapy",
+      "rest": "30–60 seconds",
+      "sets": 3,
+      "reps": "10"
+    },
+    {
+      "title": "5A. Supine bridge (glute bridge)",
+      "description": "Lie on your back with knees bent and arms alongside your body. Raise and lower your hips in a controlled manner.",
+      "dosage": "3 sets of 10.",
+      "image": "https://static.wixstatic.com/media/d109f6_9ac0a4ef5bc242309d00845c5aee964e~mv2.png/v1/fill/w_980%2Ch_772%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_auto/d109f6_9ac0a4ef5bc242309d00845c5aee964e~mv2.png",
+      "source": "Physio K",
+      "sourceUrl": "https://www.physiok.com.au/injuries-and-conditions/lower-back-pain",
+      "fallback": "https://www.google.com/search?tbm=isch&q=supine%20glute%20bridge%20physiotherapy",
+      "rest": "30–60 seconds",
+      "sets": 3,
+      "reps": "10"
+    },
+    {
+      "title": "5B. Prone trunk extension",
+      "description": "Lie face down with arms alongside the body. Gently raise and lower the chest within a comfortable range.",
+      "dosage": "3 sets of 10.",
+      "image": "https://images.easyme.com/20/170/web/springer50.jpg",
+      "source": "Din Ryg",
+      "sourceUrl": "https://dinryg.dk/scheuermann",
+      "fallback": "https://www.google.com/search?tbm=isch&q=prone%20trunk%20extension%20arms%20at%20sides%20physiotherapy",
+      "rest": "30–60 seconds",
+      "sets": 3,
+      "reps": "10"
+    }
+  ],
+  "restNote": "For the last five movements, a simple starting rule is 60 seconds between sets and exercises. Extend to 90–120 seconds if still fatigued. These are suggested rest intervals, not verified original instructions. Whether unilateral repetitions are counted per side is unconfirmed.",
+  "quality": "A repetition is one complete movement; a set is a group of repetitions followed by a break. Three sets of ten allow recovery and help maintain movement quality. Prioritize controlled technique, normal breathing and the intended muscles rather than forcing repetitions when fatigued. Stop if an exercise causes new or worsening pain and consult a physiotherapist if uncertain."
+}
