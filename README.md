@@ -1,6 +1,6 @@
 # Physiotherapy exercise reference
 
-Version 3 — working guide
+Version 4 — working guide
 
 This guide records remembered exercise options, not a newly prescribed treatment plan. Groups 1 and 3 are confirmed matches. A/B options in groups 2, 4 and 5 are alternatives, not necessarily additional prescribed exercises.
 
@@ -10,7 +10,9 @@ Kneel on one knee with the opposite foot forward. Keep the trunk upright and gen
 
 **Dosage:** 3 × 30-second holds.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=half%20kneeling%20hip%20flexor%20stretch%20physiotherapy)
+<img src="https://images.ctfassets.net/hjcv6wdwxsdz/31LbsqGkyWwaiHGDmlnO9B/835b31673817ab0886c365f84725e453/image1.png?fm=png&amp;h=588&amp;q=90&amp;w=800" alt="Exercise demonstration" width="420">
+
+Image source: [Hinge Health](https://www.hingehealth.com/gb/en/resources/articles/kneeling-hip-flexor-stretch/). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=half%20kneeling%20hip%20flexor%20stretch%20physiotherapy)
 
 ## 2A. Transversus abdominis activation with Kegels
 
@@ -18,7 +20,9 @@ Lie on your back with knees bent. Gently draw in the lower abdomen and contract 
 
 **Dosage:** 3 sets of 10 × 5-second holds.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20transversus%20abdominis%20activation%20physiotherapy)
+<img src="https://pbs.twimg.com/media/Ekl9_sYW0AAY0nu.jpg" alt="Exercise demonstration" width="420">
+
+Image source: [Dinçer Cüre, PT, DPT — illustration of abdominal drawing-in; pelvic floor contraction not visible](https://twitter.com/dincercure/status/1317722893950791680). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20transversus%20abdominis%20activation%20physiotherapy)
 
 ## 2B. Supine posterior pelvic tilt
 
@@ -26,7 +30,9 @@ Lie on your back with knees bent. Gently rotate the pelvis to flatten the lower 
 
 **Dosage:** 3 sets of 10 × 5-second holds.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20posterior%20pelvic%20tilt%20physiotherapy)
+<img src="https://assets.website-files.com/63d984f782ac736a012cbe68/64466720532995545698a79c_Pelvic-tilts-1024x749.jpeg" alt="Exercise demonstration" width="420">
+
+Image source: [Inertia Physio](https://inertiaphysio.ca/blog/the-best-physiotherapy-exercises-for-lower-back-pain). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20posterior%20pelvic%20tilt%20physiotherapy)
 
 ## 3. Wall squat (wall slide) — confirmed
 
@@ -34,7 +40,9 @@ With your back against a wall and feet forward, slide down by bending the knees 
 
 **Dosage:** 3 sets of 10.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=wall%20squat%20wall%20slide%20physiotherapy)
+<img src="https://www.kramesondemand.com/utils/GetUcrImage.aspx?id=-205559" alt="Exercise demonstration" width="420">
+
+Image source: [Children’s Hospital of Philadelphia / Krames — illustration](https://chopib.staywellsolutionsonline.com/Bedside/22%2C34981). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=wall%20squat%20wall%20slide%20physiotherapy)
 
 ## 4A. Quadruped hip extension
 
@@ -42,7 +50,9 @@ On hands and knees, extend one leg backward while keeping both hands on the floo
 
 **Dosage:** 3 sets of 10.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=quadruped%20straight%20leg%20hip%20extension%20physiotherapy)
+<img src="https://www.medon.de/fileadmin/_processed_/a/0/csm_Krankengymnastik_bei_Hueftarthrose_UEbung_5_3b5c681d75.jpg" alt="Exercise demonstration" width="420">
+
+Image source: [Medon](https://www.medon.de/krankengymnastik_bei_hueftarthrose_uebung_4.html). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=quadruped%20straight%20leg%20hip%20extension%20physiotherapy)
 
 ## 4B. Bird dog
 
@@ -50,7 +60,9 @@ On hands and knees, extend one leg and the opposite arm while keeping the trunk 
 
 **Dosage:** 3 sets of 10.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=bird%20dog%20exercise%20physiotherapy)
+<img src="https://ergo-physio-rostock.de/images/krankengymnastik-1.jpg" alt="Exercise demonstration" width="420">
+
+Image source: [Hand in Hand Physiotherapy](https://ergo-physio-rostock.de/). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=bird%20dog%20exercise%20physiotherapy)
 
 ## 5A. Supine bridge (glute bridge)
 
@@ -58,7 +70,9 @@ Lie on your back with knees bent and arms alongside your body. Raise and lower y
 
 **Dosage:** 3 sets of 10.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20glute%20bridge%20physiotherapy)
+<img src="https://static.wixstatic.com/media/d109f6_9ac0a4ef5bc242309d00845c5aee964e~mv2.png/v1/fill/w_980%2Ch_772%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_auto/d109f6_9ac0a4ef5bc242309d00845c5aee964e~mv2.png" alt="Exercise demonstration" width="420">
+
+Image source: [Physio K](https://www.physiok.com.au/injuries-and-conditions/lower-back-pain). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20glute%20bridge%20physiotherapy)
 
 ## 5B. Prone trunk extension
 
@@ -66,7 +80,9 @@ Lie face down with arms alongside the body. Gently raise and lower the chest wit
 
 **Dosage:** 3 sets of 10.
 
-[Find visual demonstrations](https://www.google.com/search?tbm=isch&q=prone%20trunk%20extension%20arms%20at%20sides%20physiotherapy)
+<img src="https://images.easyme.com/20/170/web/springer50.jpg" alt="Exercise demonstration" width="420">
+
+Image source: [Din Ryg](https://dinryg.dk/scheuermann). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=prone%20trunk%20extension%20arms%20at%20sides%20physiotherapy)
 
 ## Quick reference
 
@@ -90,4 +106,4 @@ A repetition is one complete movement; a set is a group of repetitions followed 
 ## Revision notes
 
 - Groups 1 and 3 confirmed; groups 2, 4 and 5 retain alternatives.
-- Visual links lead to image searches, not verified individual photographs. Embedded photographs remain to be added.
+- Added eight inline externally hosted visual references (six photographs and two illustrations). Images remain on their original hosts; availability depends on those hosts and GitHub’s image proxy. Source links and image-search fallbacks are retained.
