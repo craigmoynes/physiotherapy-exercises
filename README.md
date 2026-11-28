@@ -1,6 +1,6 @@
 # Physiotherapy exercise reference
 
-Version 5 — working guide
+Version 6 — working guide
 
 The five original exercises have been identified. Three additional movements are retained as future options, not part of the original routine or necessarily more advanced clinically.
 
@@ -65,6 +65,9 @@ Image source: [Din Ryg](https://dinryg.dk/scheuermann). [Find visual demonstrati
 
 ## Future exercise options
 
+<details>
+<summary>Show three future exercise options</summary>
+
 Not part of the original routine. Confirm suitability before adding them.
 
 ### 2B. Supine posterior pelvic tilt
@@ -99,6 +102,8 @@ Lie on your back with knees bent and arms alongside your body. Raise and lower y
 
 Image source: [Physio K](https://www.physiok.com.au/injuries-and-conditions/lower-back-pain). [Find visual demonstrations](https://www.google.com/search?tbm=isch&q=supine%20glute%20bridge%20physiotherapy)
 
+
+</details>
 
 ## Quick reference — original routine
 
